@@ -9,7 +9,7 @@ Why 302 and not 301: browsers cache a 301 indefinitely. Anyone who visits
 launches.
 
 Like `aureka.at`, this runs on Blossom only temporarily (Blossom is a
-preview/staging platform per `aurekasystems/infrastructure`), so the route is
+preview/staging platform per `aureka-systems/infrastructure`), so the route is
 kept here and not in the infrastructure repository.
 
 ## Files
@@ -75,5 +75,5 @@ Expected: `HTTP/2 302` with `location: https://aureka.at/products/space`.
 
 Remove `sites-enabled/aureka-space.caddy`, validate and reload the proxy.
 For the real launch, replace the route with a `reverse_proxy` to a site
-container, following the pattern in `aurekasystems/aureka.at`
+container, following the pattern in `aureka-systems/aureka.at`
 (`docs/DEPLOYMENT.md`).
